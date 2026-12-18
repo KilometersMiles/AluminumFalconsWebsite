@@ -3,9 +3,18 @@ import React, { useState } from 'react';
 import { globalStyles, themeColors } from '../styles';
 
 export default function Robots() {
-  const [selectedYear, setSelectedYear] = useState('DECODE');
+  const [selectedYear, setSelectedYear] = useState('BIOBUZZ');
 
   const robotSpecs = {
+    BIOBUZZ: {
+      name: 'KEVIN THE GREAT',
+      image:
+        'photos/robotPhotos/biobuzz.png',
+      drive: '4x Gobilda 435 RPM / Aluminum Chassis',
+      weight: '18.0 lbs',
+      features:
+        'Aluminum parallel plates with star wars pocketing. Turret Tracking. Limelight & Pinpoint localization. Custom silicone wheel intake.',
+    },
     DECODE: {
       name: 'KEVIN SENIOR',
       image:
@@ -36,6 +45,7 @@ export default function Robots() {
         onChange={(e) => setSelectedYear(e.target.value)}
         style={globalStyles.dropdown}
       >
+        <option value="BIOBUZZ">BIOBUZZ</option>
         <option value="DECODE">DECODE</option>
         <option value="INDEEP">INTO THE DEEP</option>
       </select>

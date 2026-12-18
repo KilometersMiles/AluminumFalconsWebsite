@@ -4,7 +4,7 @@ import { globalStyles, themeColors } from '../styles';
 import HoverCard from '../components/HoverCard.jsx';
 
 export default function Team() {
-  const [selectedYear, setSelectedYear] = useState('DECODE');
+  const [selectedYear, setSelectedYear] = useState('BIOBUZZ');
 
   const coachesData = [
     {
@@ -45,11 +45,6 @@ export default function Team() {
         name: 'Lewis Higginson',
         role: 'Build Team & Portfolio',
         image: 'photos/teamPhotos/Lewis.jpg',
-      },
-      {
-        name: 'Anna Auman',
-        role: 'Outreach & Pit',
-        image: 'photos/teamPhotos/Anna.jpg',
       },
       {
         name: 'Sean Olson',
